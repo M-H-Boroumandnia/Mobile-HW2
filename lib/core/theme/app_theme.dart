@@ -5,7 +5,7 @@ import 'app_colors.dart';
 import 'app_tokens.dart';
 
 abstract final class AppFonts {
-  static const persian = 'Vazirmatn';
+  static const persian = 'B Nazanin';
   static const latin = 'Inter';
 
   static String forLanguage(String languageCode) => languageCode == 'fa' ? persian : latin;

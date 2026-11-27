@@ -28,7 +28,7 @@ Every main section in the product overview is implemented, and data is stored on
 - **Semester management**: the active semester, an end-and-archive flow (with an optional term GPA), archived semesters kept read-only for reference, and the cumulative GPA computed from archived terms.
 - **Data management**: storage statistics, JSON backup export in the schema's nested format, restore with validation, load sample data and erase all data.
 - **Global search**: across courses, assignments, projects and phases, exams and events, with per-type counts.
-- **Localization**: Persian (RTL, Jalali calendar, Persian digits, Vazirmatn) is the default. English (LTR, Gregorian calendar, Inter) is also available. Switching language changes direction, dates, digits and every label at once.
+- **Localization**: Persian (RTL, Jalali calendar, Persian digits, B Nazanin) is the default. English (LTR, Gregorian calendar, Inter) is also available. Switching language changes direction, dates, digits and every label at once.
 - **Onboarding**: splash screen, welcome screen, and a language and theme step with optional sample data.
 
 ### Rules from the product overview
@@ -138,7 +138,7 @@ Reminders are computed from the data and scheduled with the device's notificatio
 
 ### Visual refinements after device testing
 
-- **Persian typeface.** The design system specifies B Nazanin. On a real phone, B Nazanin at the design's 10 to 13 sp sizes was too small to read comfortably. The app uses Vazirmatn instead: it is designed for screen UI, legible at small sizes, and open-source. The type scale keeps the design's hierarchy, with a global readability factor (1.12 for Persian, 1.1 for English) applied on top of the user's system font size.
+- **Text size.** The app uses the design's fonts (B Nazanin for Persian, Inter for English). On a real phone, the design's 10 to 13 sp sizes were too small to read comfortably, so the type scale keeps the design's hierarchy with a global readability factor (1.12 for Persian, 1.1 for English) applied on top of the user's system font size.
 - **Time picker.** The Material clock dial packed the 24 hours too tightly. It was replaced with a two-column hour/minute wheel with localized digits and larger buttons.
 - **Text direction in inputs.** Text fields take their direction from the first strong character typed, so Persian text is right-to-left even in the English UI. Long entries wrap onto more lines instead of scrolling sideways, which used to hide the start of Persian text behind the field border.
 - **Calendar cells.** Day numbers are centered in their highlight, with the activity dots drawn below it.
