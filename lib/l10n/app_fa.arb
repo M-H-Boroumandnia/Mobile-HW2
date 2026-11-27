@@ -1,0 +1,931 @@
+{
+  "@@locale": "fa",
+  "appName": "کمپس‌لایف",
+  "appVersion": "CampusLife v1.0",
+  "loading": "در حال بارگذاری...",
+  "save": "ذخیره",
+  "cancel": "انصراف",
+  "delete": "حذف",
+  "edit": "ویرایش",
+  "close": "بستن",
+  "back": "بازگشت",
+  "requiredField": "این فیلد الزامی است",
+  "viewAction": "مشاهده",
+  "saved": "تغییرات ذخیره شد",
+  "deletedMessage": "حذف شد",
+  "optionalSuffix": "(اختیاری)",
+  "navHome": "خانه",
+  "navTimetable": "برنامه",
+  "navCourses": "دروس",
+  "navCalendar": "تقویم",
+  "navProfile": "پروفایل",
+  "onboardingTagline": "مدیریت هوشمند و کاملاً آفلاین زندگی دانشگاهی",
+  "onboardingBody": "کلاس‌ها، تکالیف، پروژه‌ها و امتحانات خود را بدون نیاز به اینترنت مدیریت کنید.",
+  "onboardingStart": "شروع",
+  "onboardingSkip": "ورود بدون تنظیمات",
+  "setupTitle": "زبان و پوسته",
+  "setupSubtitle": "زبان و ظاهر برنامه را انتخاب کنید.",
+  "languagePersian": "فارسی",
+  "languagePersianHint": "تقویم شمسی • راست‌چین",
+  "languageEnglish": "English",
+  "languageEnglishHint": "Gregorian Calendar • LTR",
+  "themeLabel": "پوسته برنامه:",
+  "themeLight": "روشن",
+  "themeDark": "تاریک",
+  "themeSystem": "سیستم",
+  "setupSampleData": "شروع با داده‌های نمونه",
+  "setupSampleDataHint": "برای آشنایی با امکانات برنامه",
+  "setupFinish": "شروع استفاده",
+  "lockTitle": "ورود به کمپس‌لایف",
+  "lockSubtitle": "پین ۴ رقمی را وارد کنید",
+  "lockWrongPin": "پین وارد شده اشتباه است",
+  "lockBiometric": "ورود با اثر انگشت",
+  "biometricReason": "برای ورود به کمپس‌لایف هویت خود را تایید کنید",
+  "pinSetupTitle": "تعیین پین جدید",
+  "pinSetupSubtitle": "یک پین ۴ رقمی انتخاب کنید",
+  "pinConfirmTitle": "تکرار پین",
+  "pinConfirmSubtitle": "پین را دوباره وارد کنید",
+  "pinMismatch": "پین‌ها یکسان نیستند، دوباره تلاش کنید",
+  "pinEnabledMessage": "ورود با پین فعال شد",
+  "pinDisabledMessage": "ورود با پین غیرفعال شد",
+  "deleteDigit": "حذف رقم",
+  "greeting": "سلام، {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingNoName": "سلام!",
+  "kpiGpa": "معدل کل",
+  "kpiCredits": "واحدهای جاری",
+  "kpiCreditsValue": "{count} واحد",
+  "@kpiCreditsValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "kpiTasks": "تمرین‌های فعال",
+  "kpiTasksValue": "{count} تمرین",
+  "@kpiTasksValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "todayClasses": "کلاس‌های امروز ({count} جلسه)",
+  "@todayClasses": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "viewSchedule": "مشاهده برنامه",
+  "deadlinesTitle": "مهلت‌های نزدیک و تکالیف",
+  "allAssignments": "همه تکالیف",
+  "upcomingTitle": "امتحان‌ها و رویدادهای نزدیک",
+  "noClassesToday": "امروز کلاسی ندارید",
+  "noClassesTodayBody": "از فرصت امروز برای مرور درس‌ها و تکالیف استفاده کنید.",
+  "noDeadlines": "مهلت نزدیکی ندارید",
+  "daysLeft": "{count} روز مانده",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "hoursLeft": "{count} ساعت مانده",
+  "@hoursLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "dueToday": "امروز",
+  "daysLeftUnit": "روز مانده",
+  "progressOf": "پیشرفت: {done} از {total}",
+  "@progressOf": {
+    "placeholders": {
+      "done": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "extendedUntil": "تمدید تا {date}",
+  "@extendedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dueOn": "مهلت: {date}",
+  "@dueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "quickAdd": "ثبت سریع",
+  "quickAddTitle": "افزودن مورد جدید",
+  "welcomeTitle": "خوش‌آمدگویی به کمپس‌لایف",
+  "welcomeBody": "مدیریت یکپارچه و آفلاین زندگی دانشگاهی. با افزودن اولین درس شروع کنید.",
+  "startAction": "شروع",
+  "noSemesterTitle": "نیم‌سال فعالی ندارید",
+  "noSemesterBody": "برای ثبت دروس و برنامه، ابتدا یک نیم‌سال تحصیلی تعریف کنید.",
+  "notificationsTooltip": "یادآورها و اعلان‌ها",
+  "searchTooltip": "جستجوی سراسری",
+  "statusNotStarted": "شروع‌نشده",
+  "statusInProgress": "در حال انجام",
+  "statusCompleted": "تکمیل‌شده",
+  "statusOverdue": "دیرکرده",
+  "statusExtended": "دارای تمدید",
+  "coursesTitle": "دروس تحصیلی",
+  "coursesSubtitle": "{count} درس • {credits} واحد",
+  "@coursesSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "credits": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchCoursesHint": "جستجوی نام درس، کد یا استاد...",
+  "filterAll": "همه",
+  "filterToday": "کلاس امروز",
+  "filterWithProject": "دارای پروژه",
+  "filterWithExam": "دارای آزمون",
+  "creditsValue": "{count} واحد",
+  "@creditsValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "assignmentsCount": "{count} تمرین",
+  "@assignmentsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "projectsCount": "{count} پروژه",
+  "@projectsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "examsCount": "{count} آزمون",
+  "@examsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noActivities": "بدون فعالیت فعال",
+  "noCoursesTitle": "فهرست دروس خالی",
+  "noCoursesBody": "هنوز درسی برای این نیم‌سال تعریف نشده است.",
+  "addCourse": "افزودن درس",
+  "noResultsTitle": "نتیجه‌ای یافت نشد",
+  "noResultsBody": "موردی مطابق با عبارت جستجو شده پیدا نشد.",
+  "courseFormNew": "درس جدید",
+  "courseFormEdit": "ویرایش درس",
+  "fieldCourseTitle": "نام درس",
+  "fieldCourseTitleHint": "مثال: ساختمان داده‌ها",
+  "fieldCode": "کد درس",
+  "fieldInstructor": "نام استاد",
+  "fieldCredits": "تعداد واحد",
+  "fieldRoom": "محل برگزاری پیش‌فرض",
+  "fieldColor": "رنگ اختصاصی درس",
+  "deleteCourseTitle": "حذف درس؟",
+  "deleteCourseBody": "تمام جلسات، تکالیف، پروژه‌ها و آزمون‌های این درس حذف خواهند شد.",
+  "tabOverview": "نمای کلی",
+  "tabAssignments": "تمرین‌ها",
+  "tabProjects": "پروژه‌ها",
+  "tabExams": "آزمون‌ها",
+  "courseCodeInstructor": "کد درس {code} • {instructor}",
+  "@courseCodeInstructor": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "instructor": {
+        "type": "String"
+      }
+    }
+  },
+  "overviewInstructor": "استاد",
+  "overviewCredits": "تعداد واحد",
+  "overviewRoom": "محل کلاس",
+  "overviewCode": "کد درس",
+  "overviewSessions": "جلسات هفتگی",
+  "overviewActivity": "خلاصه فعالیت‌ها",
+  "noSessions": "جلسه‌ای برای این درس ثبت نشده است",
+  "addSession": "افزودن جلسه",
+  "officialDeadline": "مهلت رسمی: {date}",
+  "@officialDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "checklistProgress": "چک‌لیست سوالات ({done} از {total}):",
+  "@checklistProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "extendAction": "تمدید مهلت",
+  "markComplete": "تکمیل شد",
+  "reopen": "بازگشایی مجدد",
+  "extensionHistory": "سابقه تمدید مهلت",
+  "extensionEntry": "از {from} به {to}",
+  "@extensionEntry": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "addAssignment": "افزودن تمرین",
+  "noAssignmentsTitle": "تمرینی ثبت نشده",
+  "noAssignmentsBody": "تکالیف این درس را با چک‌لیست سوالات ثبت و پیگیری کنید.",
+  "assignmentFormNew": "تمرین جدید",
+  "assignmentFormEdit": "ویرایش تمرین",
+  "fieldTitle": "عنوان",
+  "fieldDescription": "توضیحات",
+  "fieldDeadline": "مهلت تحویل",
+  "fieldCourse": "درس",
+  "checklistItems": "چک‌لیست سوالات",
+  "addChecklistItem": "افزودن سوال",
+  "checklistItemHint": "مثال: سوال ۱",
+  "deleteAssignmentTitle": "حذف تمرین؟",
+  "deleteAssignmentBody": "این تمرین به همراه چک‌لیست و سابقه تمدید آن حذف خواهد شد.",
+  "addProject": "افزودن پروژه",
+  "noProjectsTitle": "پروژه‌ای ثبت نشده",
+  "noProjectsBody": "پروژه‌های چندمرحله‌ای را به فازهای کوچک‌تر و قابل مدیریت تقسیم کنید.",
+  "projectFormNew": "پروژه جدید",
+  "projectFormEdit": "ویرایش پروژه",
+  "phases": "فازهای پروژه",
+  "addPhase": "افزودن فاز",
+  "phaseTitleHint": "عنوان فاز {number}",
+  "@phaseTitleHint": {
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "phaseOf": "فاز {current} از {total}",
+  "@phaseOf": {
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "phaseDeadline": "تحویل: {date}",
+  "@phaseDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "addTask": "افزودن وظیفه",
+  "taskHint": "وظیفه جدید...",
+  "markPhaseDone": "تکمیل فاز",
+  "phaseCompleted": "فاز تکمیل شد",
+  "allPhasesDone": "همه فازها تکمیل شده‌اند",
+  "needOnePhase": "حداقل یک فاز تعریف کنید",
+  "deleteProjectTitle": "حذف پروژه؟",
+  "deleteProjectBody": "این پروژه با تمام فازها و وظایف آن حذف خواهد شد.",
+  "addExam": "افزودن آزمون",
+  "noExamsTitle": "آزمونی ثبت نشده",
+  "noExamsBody": "میان‌ترم، پایان‌ترم و کوییزهای این درس را ثبت کنید.",
+  "examFormNew": "آزمون جدید",
+  "examFormEdit": "ویرایش آزمون",
+  "examTypeMidterm": "میان‌ترم",
+  "examTypeFinal": "پایان‌ترم",
+  "examTypeQuiz": "کوییز",
+  "fieldExamType": "نوع ارزیابی",
+  "fieldDate": "تاریخ",
+  "fieldTime": "ساعت",
+  "fieldExamRoom": "محل برگزاری",
+  "fieldSeat": "شماره صندلی",
+  "fieldTopics": "محدوده مطالب",
+  "fieldTopicsHint": "مباحث را با ویرگول جدا کنید",
+  "prepLevel": "میزان آمادگی: {percent}٪",
+  "@prepLevel": {
+    "placeholders": {
+      "percent": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "examTitle": "{type} {course}",
+  "@examTitle": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "seatValue": "صندلی {seat}",
+  "@seatValue": {
+    "placeholders": {
+      "seat": {
+        "type": "String"
+      }
+    }
+  },
+  "examHeld": "برگزار شده",
+  "deleteExamTitle": "حذف آزمون؟",
+  "deleteExamBody": "اطلاعات این آزمون حذف خواهد شد.",
+  "extendSheetTitle": "تمدید مهلت تحویل",
+  "originalDeadline": "مهلت اولیه: {date}",
+  "@originalDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "newDeadline": "مهلت جدید: {date}",
+  "@newDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "pickNewDeadline": "انتخاب مهلت جدید",
+  "extendReasonLabel": "دلیل تمدید یا توضیحات تکمیلی:",
+  "extendReasonHint": "مثال: هماهنگی با استاد جهت تکمیل پیاده‌سازی",
+  "extendConfirm": "ثبت تمدید مهلت",
+  "extendSuccess": "مهلت تمرین با موفقیت تا {date} تمدید شد",
+  "@extendSuccess": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "extendMustBeLater": "مهلت جدید باید بعد از مهلت فعلی باشد",
+  "timetableTitle": "برنامه هفتگی کلاس‌ها",
+  "currentTime": "زمان جاری {time}",
+  "@currentTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "noClassesDay": "برای این روز کلاسی ثبت نشده است",
+  "sessionFormNew": "جلسه جدید",
+  "sessionFormEdit": "ویرایش جلسه",
+  "fieldDay": "روز هفته",
+  "fieldStart": "ساعت شروع",
+  "fieldEnd": "ساعت پایان",
+  "fieldClassroom": "محل برگزاری",
+  "sessionConflict": "این جلسه با کلاس «{course}» تداخل زمانی دارد",
+  "@sessionConflict": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "endBeforeStart": "ساعت پایان باید بعد از ساعت شروع باشد",
+  "deleteSessionTitle": "حذف جلسه؟",
+  "deleteSessionBody": "این جلسه از برنامه هفتگی حذف خواهد شد.",
+  "weekView": "نمای کل هفته",
+  "dayView": "نمای روزانه",
+  "emptyTimetableTitle": "برنامه هفتگی خالی",
+  "emptyTimetableBody": "با افزودن ساعات تشکیل کلاس‌ها، جدول زمانی خود را بسازید.",
+  "needCourseFirst": "ابتدا یک درس اضافه کنید",
+  "sessionTime": "{start} تا {end}",
+  "@sessionTime": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarTitle": "تقویم دانشگاهی",
+  "calendarSystemName": "هجری شمسی",
+  "agendaFor": "رویدادها و برنامه‌های {date}",
+  "@agendaFor": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "noAgenda": "برای این روز موردی ثبت نشده است",
+  "monthView": "ماهانه",
+  "weekViewShort": "هفتگی",
+  "today": "امروز",
+  "previousPeriod": "قبلی",
+  "nextPeriod": "بعدی",
+  "kindClass": "کلاس",
+  "kindAssignment": "تمرین",
+  "kindExam": "آزمون",
+  "kindProject": "پروژه",
+  "kindEvent": "رویداد",
+  "classTitle": "کلاس {course}",
+  "@classTitle": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineTitle": "مهلت {title}",
+  "@deadlineTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "allCourses": "همه دروس",
+  "addEvent": "افزودن رویداد",
+  "eventFormNew": "رویداد جدید",
+  "eventFormEdit": "ویرایش رویداد",
+  "fieldCategory": "دسته‌بندی",
+  "fieldLocation": "مکان یا لینک",
+  "fieldOrganizer": "برگزارکننده",
+  "fieldReminder": "یادآوری قبل از رویداد",
+  "categoryAcademic": "آموزشی",
+  "categoryWorkshop": "کارگاه",
+  "categorySeminar": "سمینار",
+  "categoryCultural": "فرهنگی",
+  "categorySports": "ورزشی",
+  "categoryPersonal": "شخصی",
+  "categoryOther": "سایر",
+  "deleteEventTitle": "حذف رویداد؟",
+  "deleteEventBody": "این رویداد و یادآور آن حذف خواهد شد.",
+  "reminderOn": "یادآور فعال",
+  "profileTitle": "پروفایل دانشجو",
+  "profileSubtitle": "حساب کاربری و تنظیمات",
+  "profileNoName": "دانشجوی کمپس‌لایف",
+  "studentNumberValue": "شماره دانشجویی: {number}",
+  "@studentNumberValue": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "gpaValue": "معدل {gpa}",
+  "@gpaValue": {
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      }
+    }
+  },
+  "entryYearValue": "ورودی {year}",
+  "@entryYearValue": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "settingTheme": "پوسته ظاهری",
+  "settingSemesters": "مدیریت نیم‌سال‌ها",
+  "settingLanguage": "زبان و تقویم",
+  "languageValueFa": "فارسی",
+  "languageValueEn": "English",
+  "settingBackup": "پشتیبان‌گیری آفلاین",
+  "settingBackupValue": "پشتیبان و بازیابی",
+  "sectionSecurity": "امنیت و ورود",
+  "sectionPreferences": "اعلان‌ها و تقویم",
+  "settingPin": "ورود با پین",
+  "settingBiometric": "ورود با اثر انگشت",
+  "switchOn": "فعال",
+  "switchOff": "غیرفعال",
+  "settingNotifications": "اعلان‌های یادآوری",
+  "settingReminder": "زمان پیش‌فرض یادآوری",
+  "reminderMinutesValue": "{count} دقیقه قبل",
+  "@reminderMinutesValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reminderHoursValue": "{count} ساعت قبل",
+  "@reminderHoursValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reminderDayValue": "یک روز قبل",
+  "settingWeekStart": "روز آغاز هفته",
+  "editProfile": "ویرایش پروفایل",
+  "fieldName": "نام و نام خانوادگی",
+  "fieldMajor": "رشته تحصیلی",
+  "fieldFaculty": "دانشکده",
+  "fieldStudentNumber": "شماره دانشجویی",
+  "fieldEntryYear": "سال ورود",
+  "biometricUnavailable": "حسگر اثر انگشت روی این دستگاه در دسترس یا تنظیم نشده است",
+  "biometricNeedsPin": "ابتدا ورود با پین را فعال کنید",
+  "notificationsDenied": "اجازه نمایش اعلان داده نشد",
+  "notificationsTitle": "مرکز یادآورها و اعلان‌ها",
+  "notificationsSubtitle": "اعلان‌های محلی دستگاه",
+  "classInMinutes": "کلاس در {count} دقیقه آینده",
+  "@classInMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "classNow": "کلاس در حال برگزاری",
+  "classLaterToday": "کلاس امروز ساعت {time}",
+  "@classLaterToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineTodayAt": "مهلت تحویل امروز ساعت {time}",
+  "@deadlineTodayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineTomorrowAt": "مهلت تحویل فردا ساعت {time}",
+  "@deadlineTomorrowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineInDays": "مهلت تحویل تا {count} روز دیگر",
+  "@deadlineInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "deadlinePassed": "مهلت تحویل گذشته است",
+  "examCountdown": "یادآور آزمون {type}",
+  "@examCountdown": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "eventUpcoming": "رویداد پیش رو",
+  "backupDone": "پشتیبان‌گیری موفق محلی",
+  "backupDoneBody": "فایل پشتیبان با موفقیت در دستگاه ذخیره شد",
+  "inMinutes": "{count} دقیقه دیگر",
+  "@inMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "inHours": "{count} ساعت دیگر",
+  "@inHours": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "inDays": "{count} روز مانده",
+  "@inDays": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "nowLabel": "هم‌اکنون",
+  "yesterday": "دیروز",
+  "daysAgo": "{count} روز پیش",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noNotificationsTitle": "اعلان تازه‌ای ندارید",
+  "noNotificationsBody": "یادآورهای کلاس‌ها، مهلت‌ها و آزمون‌ها اینجا نمایش داده می‌شوند.",
+  "notificationChannel": "یادآورهای کمپس‌لایف",
+  "notificationChannelDescription": "یادآور کلاس‌ها، مهلت تکالیف، آزمون‌ها و رویدادها",
+  "notifyClassTitle": "کلاس {course}",
+  "@notifyClassTitle": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyClassBody": "ساعت {time} • {room}",
+  "@notifyClassBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyDeadlineTitle": "مهلت تحویل: {title}",
+  "@notifyDeadlineTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyDeadlineBody": "{course} • تا {date}",
+  "@notifyDeadlineBody": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyExamTitle": "آزمون پیش رو: {title}",
+  "@notifyExamTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyEventTitle": "رویداد: {title}",
+  "@notifyEventTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyAtPlace": "{date} • {place}",
+  "@notifyAtPlace": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "semestersTitle": "مدیریت نیم‌سال‌های تحصیلی",
+  "semestersSubtitle": "آرشیو و انتقال ترم",
+  "activeTag": "ترم جاری",
+  "semesterStats": "تعداد دروس: {courses} درس • کل واحدها: {credits} واحد",
+  "@semesterStats": {
+    "placeholders": {
+      "courses": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "credits": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "endSemester": "اتمام و آرشیو نیم‌سال",
+  "pastSemesters": "نیم‌سال‌های آرشیو شده پیشین:",
+  "pastStats": "معدل: {gpa} • {credits} واحد • {courses} درس",
+  "@pastStats": {
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      },
+      "credits": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "courses": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noGpa": "ثبت نشده",
+  "newSemester": "تعریف نیم‌سال تحصیلی جدید",
+  "noPastSemesters": "هنوز نیم‌سالی آرشیو نشده است",
+  "deleteSemesterTitle": "حذف نیم‌سال آرشیو شده؟",
+  "deleteSemesterBody": "این نیم‌سال به همراه تمام دروس و فعالیت‌های آن برای همیشه حذف می‌شود.",
+  "endSemesterTitle": "اتمام و آرشیو نیم‌سال تحصیلی؟",
+  "endSemesterBody": "دروس و فعالیت‌های این ترم در حافظه دستگاه آرشیو شده و ترم جدید با اطلاعات خالی آغاز می‌شود. فعالیت‌های ناتمام به ترم جدید منتقل نمی‌شوند.",
+  "archiveAndStart": "آرشیو و شروع ترم جدید",
+  "semesterFormTitle": "نیم‌سال جدید",
+  "semesterEditTitle": "ویرایش نیم‌سال",
+  "fieldSemesterTitle": "عنوان نیم‌سال",
+  "fieldSemesterTitleHint": "مثال: نیم‌سال دوم ۱۴۰۵-۱۴۰۶",
+  "fieldStartDate": "تاریخ شروع",
+  "fieldEndDate": "تاریخ پایان",
+  "fieldTermGpa": "معدل این ترم",
+  "invalidGpa": "معدل باید عددی بین ۰ تا ۲۰ باشد",
+  "endAfterStart": "تاریخ پایان باید بعد از تاریخ شروع باشد",
+  "archivedTag": "آرشیو",
+  "semesterArchived": "نیم‌سال آرشیو شد و ترم جدید آغاز شد",
+  "semesterCreated": "نیم‌سال جدید ایجاد شد",
+  "archivedReadOnly": "اطلاعات این نیم‌سال برای مراجعه نگهداری می‌شود.",
+  "replaceActiveWarning": "نیم‌سال جاری پیش از ایجاد ترم جدید آرشیو خواهد شد.",
+  "dataTitle": "مدیریت پایگاه داده و داده‌ها",
+  "dataSubtitle": "ذخیره‌سازی کاملاً آفلاین SQLite",
+  "privacyTitle": "حریم خصوصی ۱۰۰٪ و بدون سرور",
+  "privacyBody": "تمام اطلاعات در پایگاه داده SQLite گوشی شما ذخیره شده و هیچ داده‌ای به سرور ارسال نمی‌شود.",
+  "storageTitle": "وضعیت حافظه محلی:",
+  "storageStats": "حجم دیتابیس: {size} • {courses} درس • {assignments} تمرین",
+  "@storageStats": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "courses": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "assignments": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "sizeKilobytes": "{size} کیلوبایت",
+  "@sizeKilobytes": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeMegabytes": "{size} مگابایت",
+  "@sizeMegabytes": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "lastBackup": "آخرین پشتیبان: {date}",
+  "@lastBackup": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "exportTitle": "پشتیبان‌گیری (Export JSON):",
+  "exportAction": "دریافت فایل پشتیبان JSON",
+  "importTitle": "بازیابی اطلاعات (Restore Backup):",
+  "importAction": "انتخاب فایل پشتیبان JSON",
+  "importConfirmTitle": "بازیابی اطلاعات؟",
+  "importConfirmBody": "تمام داده‌های فعلی با محتوای فایل پشتیبان جایگزین می‌شوند.",
+  "importAction2": "بازیابی",
+  "importSuccess": "{count} رکورد با موفقیت بازیابی شد",
+  "@importSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "importInvalid": "فایل انتخاب‌شده یک پشتیبان معتبر کمپس‌لایف نیست",
+  "exportSuccess": "فایل پشتیبان ذخیره شد",
+  "resetTitle": "بازنشانی داده‌ها:",
+  "loadSample": "بارگذاری داده‌های نمونه",
+  "loadSampleBody": "داده‌های فعلی حذف و داده‌های نمونه جایگزین می‌شوند.",
+  "clearData": "حذف همه داده‌ها",
+  "clearDataBody": "تمام نیم‌سال‌ها، دروس، تکالیف و رویدادها برای همیشه حذف می‌شوند.",
+  "dataCleared": "همه داده‌ها حذف شدند",
+  "sampleLoaded": "داده‌های نمونه بارگذاری شد",
+  "confirmAction": "تایید",
+  "searchTitle": "جستجوی سراسری",
+  "searchSubtitle": "دروس، تمارین، پروژه‌ها و آزمون‌ها",
+  "searchHint": "جستجوی درس، تمرین یا رویداد...",
+  "searchFilterCount": "{label} ({count})",
+  "@searchFilterCount": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchStartTitle": "جستجو در همه بخش‌ها",
+  "searchStartBody": "نام درس، عنوان تمرین، پروژه، آزمون یا رویداد را وارد کنید.",
+  "clearSearch": "پاک کردن",
+  "assignmentsTitle": "همه تکالیف",
+  "assignmentsSubtitle": "{count} تمرین فعال",
+  "@assignmentsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "filterActive": "فعال",
+  "filterOverdue": "دیرکرده",
+  "filterDone": "تکمیل‌شده",
+  "profilePhoto": "تصویر پروفایل",
+  "choosePhoto": "انتخاب تصویر",
+  "removePhoto": "حذف تصویر",
+  "imageSourceTitle": "انتخاب تصویر از",
+  "fromGallery": "گالری",
+  "fromCamera": "دوربین",
+  "eventPoster": "پوستر رویداد (اختیاری)",
+  "addPoster": "افزودن پوستر",
+  "changePoster": "تغییر پوستر",
+  "removePoster": "حذف پوستر",
+  "imagePickFailed": "دسترسی به تصویر ممکن نشد",
+  "pickDate": "انتخاب تاریخ",
+  "pickTime": "انتخاب ساعت"
+}

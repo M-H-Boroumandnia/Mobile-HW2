@@ -1,0 +1,931 @@
+{
+  "@@locale": "en",
+  "appName": "CampusLife",
+  "appVersion": "CampusLife v1.0",
+  "loading": "Loading...",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "close": "Close",
+  "back": "Back",
+  "requiredField": "This field is required",
+  "viewAction": "View",
+  "saved": "Changes saved",
+  "deletedMessage": "Deleted",
+  "optionalSuffix": "(optional)",
+  "navHome": "Home",
+  "navTimetable": "Timetable",
+  "navCourses": "Courses",
+  "navCalendar": "Calendar",
+  "navProfile": "Profile",
+  "onboardingTagline": "Your offline university life, organized",
+  "onboardingBody": "Manage your classes, assignments, projects and exams without an internet connection.",
+  "onboardingStart": "Get started",
+  "onboardingSkip": "Skip setup",
+  "setupTitle": "Language & theme",
+  "setupSubtitle": "Choose the app language and appearance.",
+  "languagePersian": "فارسی",
+  "languagePersianHint": "Jalali calendar • RTL",
+  "languageEnglish": "English",
+  "languageEnglishHint": "Gregorian Calendar • LTR",
+  "themeLabel": "App theme:",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "setupSampleData": "Start with sample data",
+  "setupSampleDataHint": "A quick way to explore the app",
+  "setupFinish": "Start using",
+  "lockTitle": "Unlock CampusLife",
+  "lockSubtitle": "Enter your 4-digit PIN",
+  "lockWrongPin": "Incorrect PIN",
+  "lockBiometric": "Unlock with fingerprint",
+  "biometricReason": "Confirm your identity to open CampusLife",
+  "pinSetupTitle": "Set a new PIN",
+  "pinSetupSubtitle": "Choose a 4-digit PIN",
+  "pinConfirmTitle": "Confirm your PIN",
+  "pinConfirmSubtitle": "Enter the PIN again",
+  "pinMismatch": "PINs do not match, try again",
+  "pinEnabledMessage": "PIN lock enabled",
+  "pinDisabledMessage": "PIN lock disabled",
+  "deleteDigit": "Delete digit",
+  "greeting": "Welcome, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingNoName": "Welcome!",
+  "kpiGpa": "Cumulative GPA",
+  "kpiCredits": "Active Credits",
+  "kpiCreditsValue": "{count} Cr",
+  "@kpiCreditsValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "kpiTasks": "Pending Tasks",
+  "kpiTasksValue": "{count, plural, =1{1 Task} other{{count} Tasks}}",
+  "@kpiTasksValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "todayClasses": "Today's Timetable ({count})",
+  "@todayClasses": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "viewSchedule": "Full Schedule",
+  "deadlinesTitle": "Deadlines",
+  "allAssignments": "All tasks",
+  "upcomingTitle": "Upcoming exams & events",
+  "noClassesToday": "No classes today",
+  "noClassesTodayBody": "A good day to catch up on assignments.",
+  "noDeadlines": "No upcoming deadlines",
+  "daysLeft": "{count, plural, =1{1 day left} other{{count} days left}}",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "hoursLeft": "{count, plural, =1{1 hour left} other{{count} hours left}}",
+  "@hoursLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "dueToday": "Today",
+  "daysLeftUnit": "days left",
+  "progressOf": "Progress: {done} of {total}",
+  "@progressOf": {
+    "placeholders": {
+      "done": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "extendedUntil": "Extended to {date}",
+  "@extendedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dueOn": "Due: {date}",
+  "@dueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "quickAdd": "Quick add",
+  "quickAddTitle": "Add new",
+  "welcomeTitle": "Welcome to CampusLife",
+  "welcomeBody": "Your academic life in one offline place. Start by adding your first course.",
+  "startAction": "Start",
+  "noSemesterTitle": "No active semester",
+  "noSemesterBody": "Create a semester to start adding courses and classes.",
+  "notificationsTooltip": "Reminders",
+  "searchTooltip": "Search",
+  "statusNotStarted": "Not started",
+  "statusInProgress": "In progress",
+  "statusCompleted": "Completed",
+  "statusOverdue": "Overdue",
+  "statusExtended": "Extended",
+  "coursesTitle": "Courses",
+  "coursesSubtitle": "{count} courses • {credits} credits",
+  "@coursesSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "credits": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchCoursesHint": "Search course, code or instructor...",
+  "filterAll": "All",
+  "filterToday": "Today",
+  "filterWithProject": "Has project",
+  "filterWithExam": "Has exam",
+  "creditsValue": "{count, plural, =1{1 Credit} other{{count} Credits}}",
+  "@creditsValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "assignmentsCount": "{count, plural, =1{1 assignment} other{{count} assignments}}",
+  "@assignmentsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "projectsCount": "{count, plural, =1{1 project} other{{count} projects}}",
+  "@projectsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "examsCount": "{count, plural, =1{1 exam} other{{count} exams}}",
+  "@examsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noActivities": "No active work",
+  "noCoursesTitle": "No courses yet",
+  "noCoursesBody": "No courses have been added to this semester yet.",
+  "addCourse": "Add course",
+  "noResultsTitle": "No results",
+  "noResultsBody": "Nothing matches your search.",
+  "courseFormNew": "New course",
+  "courseFormEdit": "Edit course",
+  "fieldCourseTitle": "Course name",
+  "fieldCourseTitleHint": "e.g. Data Structures",
+  "fieldCode": "Course code",
+  "fieldInstructor": "Instructor",
+  "fieldCredits": "Credits",
+  "fieldRoom": "Default room",
+  "fieldColor": "Course color",
+  "deleteCourseTitle": "Delete course?",
+  "deleteCourseBody": "All sessions, assignments, projects and exams of this course will be deleted.",
+  "tabOverview": "Overview",
+  "tabAssignments": "Assignments",
+  "tabProjects": "Projects",
+  "tabExams": "Exams",
+  "courseCodeInstructor": "{code} • {instructor}",
+  "@courseCodeInstructor": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "instructor": {
+        "type": "String"
+      }
+    }
+  },
+  "overviewInstructor": "Instructor",
+  "overviewCredits": "Credits",
+  "overviewRoom": "Room",
+  "overviewCode": "Code",
+  "overviewSessions": "Weekly sessions",
+  "overviewActivity": "Activity summary",
+  "noSessions": "No sessions for this course yet",
+  "addSession": "Add session",
+  "officialDeadline": "Official deadline: {date}",
+  "@officialDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "checklistProgress": "Checklist ({done} of {total}):",
+  "@checklistProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "extendAction": "Extend",
+  "markComplete": "Mark done",
+  "reopen": "Reopen",
+  "extensionHistory": "Extension history",
+  "extensionEntry": "{from} to {to}",
+  "@extensionEntry": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "addAssignment": "Add assignment",
+  "noAssignmentsTitle": "No assignments yet",
+  "noAssignmentsBody": "Track this course's assignments with a question checklist.",
+  "assignmentFormNew": "New assignment",
+  "assignmentFormEdit": "Edit assignment",
+  "fieldTitle": "Title",
+  "fieldDescription": "Description",
+  "fieldDeadline": "Deadline",
+  "fieldCourse": "Course",
+  "checklistItems": "Checklist",
+  "addChecklistItem": "Add item",
+  "checklistItemHint": "e.g. Question 1",
+  "deleteAssignmentTitle": "Delete assignment?",
+  "deleteAssignmentBody": "This assignment, its checklist and extension history will be deleted.",
+  "addProject": "Add project",
+  "noProjectsTitle": "No projects yet",
+  "noProjectsBody": "Split multi-step projects into smaller, manageable phases.",
+  "projectFormNew": "New project",
+  "projectFormEdit": "Edit project",
+  "phases": "Phases",
+  "addPhase": "Add phase",
+  "phaseTitleHint": "Phase {number} title",
+  "@phaseTitleHint": {
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "phaseOf": "Phase {current} of {total}",
+  "@phaseOf": {
+    "placeholders": {
+      "current": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "phaseDeadline": "Due {date}",
+  "@phaseDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "addTask": "Add task",
+  "taskHint": "New task...",
+  "markPhaseDone": "Complete phase",
+  "phaseCompleted": "Phase completed",
+  "allPhasesDone": "All phases completed",
+  "needOnePhase": "Add at least one phase",
+  "deleteProjectTitle": "Delete project?",
+  "deleteProjectBody": "This project with all of its phases and tasks will be deleted.",
+  "addExam": "Add exam",
+  "noExamsTitle": "No exams yet",
+  "noExamsBody": "Record midterms, finals and quizzes for this course.",
+  "examFormNew": "New exam",
+  "examFormEdit": "Edit exam",
+  "examTypeMidterm": "Midterm",
+  "examTypeFinal": "Final",
+  "examTypeQuiz": "Quiz",
+  "fieldExamType": "Type",
+  "fieldDate": "Date",
+  "fieldTime": "Time",
+  "fieldExamRoom": "Location",
+  "fieldSeat": "Seat number",
+  "fieldTopics": "Topics",
+  "fieldTopicsHint": "Separate topics with commas",
+  "prepLevel": "Preparation: {percent}%",
+  "@prepLevel": {
+    "placeholders": {
+      "percent": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "examTitle": "{course} {type}",
+  "@examTitle": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "seatValue": "Seat {seat}",
+  "@seatValue": {
+    "placeholders": {
+      "seat": {
+        "type": "String"
+      }
+    }
+  },
+  "examHeld": "Held",
+  "deleteExamTitle": "Delete exam?",
+  "deleteExamBody": "This exam will be deleted.",
+  "extendSheetTitle": "Extend deadline",
+  "originalDeadline": "Original: {date}",
+  "@originalDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "newDeadline": "New: {date}",
+  "@newDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "pickNewDeadline": "Choose new deadline",
+  "extendReasonLabel": "Reason or notes:",
+  "extendReasonHint": "e.g. Agreed with the instructor",
+  "extendConfirm": "Confirm extension",
+  "extendSuccess": "Deadline extended to {date}",
+  "@extendSuccess": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "extendMustBeLater": "The new deadline must be after the current one",
+  "timetableTitle": "Weekly Timetable",
+  "currentTime": "Now {time}",
+  "@currentTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "noClassesDay": "No classes on this day",
+  "sessionFormNew": "New session",
+  "sessionFormEdit": "Edit session",
+  "fieldDay": "Day",
+  "fieldStart": "Starts",
+  "fieldEnd": "Ends",
+  "fieldClassroom": "Room",
+  "sessionConflict": "This overlaps with \"{course}\"",
+  "@sessionConflict": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "endBeforeStart": "The end time must be after the start time",
+  "deleteSessionTitle": "Delete session?",
+  "deleteSessionBody": "This session will be removed from your timetable.",
+  "weekView": "Whole week",
+  "dayView": "Day view",
+  "emptyTimetableTitle": "Empty timetable",
+  "emptyTimetableBody": "Add your class hours to build your weekly timetable.",
+  "needCourseFirst": "Add a course first",
+  "sessionTime": "{start} – {end}",
+  "@sessionTime": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarTitle": "Academic Calendar",
+  "calendarSystemName": "Gregorian",
+  "agendaFor": "Agenda for {date}",
+  "@agendaFor": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "noAgenda": "Nothing scheduled for this day",
+  "monthView": "Month",
+  "weekViewShort": "Week",
+  "today": "Today",
+  "previousPeriod": "Previous",
+  "nextPeriod": "Next",
+  "kindClass": "Class",
+  "kindAssignment": "Assignment",
+  "kindExam": "Exam",
+  "kindProject": "Project",
+  "kindEvent": "Event",
+  "classTitle": "{course} class",
+  "@classTitle": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineTitle": "Due: {title}",
+  "@deadlineTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "allCourses": "All courses",
+  "addEvent": "Add event",
+  "eventFormNew": "New event",
+  "eventFormEdit": "Edit event",
+  "fieldCategory": "Category",
+  "fieldLocation": "Location or link",
+  "fieldOrganizer": "Organizer",
+  "fieldReminder": "Remind me before the event",
+  "categoryAcademic": "Academic",
+  "categoryWorkshop": "Workshop",
+  "categorySeminar": "Seminar",
+  "categoryCultural": "Cultural",
+  "categorySports": "Sports",
+  "categoryPersonal": "Personal",
+  "categoryOther": "Other",
+  "deleteEventTitle": "Delete event?",
+  "deleteEventBody": "This event and its reminder will be deleted.",
+  "reminderOn": "Reminder on",
+  "profileTitle": "Student Profile",
+  "profileSubtitle": "Account & settings",
+  "profileNoName": "CampusLife student",
+  "studentNumberValue": "Student ID: {number}",
+  "@studentNumberValue": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "gpaValue": "GPA {gpa}",
+  "@gpaValue": {
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      }
+    }
+  },
+  "entryYearValue": "Class of {year}",
+  "@entryYearValue": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "settingTheme": "Appearance",
+  "settingSemesters": "Semesters",
+  "settingLanguage": "Language & calendar",
+  "languageValueFa": "فارسی",
+  "languageValueEn": "English",
+  "settingBackup": "Offline backup",
+  "settingBackupValue": "Backup & restore",
+  "sectionSecurity": "Security",
+  "sectionPreferences": "Notifications & calendar",
+  "settingPin": "PIN lock",
+  "settingBiometric": "Fingerprint unlock",
+  "switchOn": "On",
+  "switchOff": "Off",
+  "settingNotifications": "Reminder notifications",
+  "settingReminder": "Default reminder",
+  "reminderMinutesValue": "{count} min before",
+  "@reminderMinutesValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reminderHoursValue": "{count, plural, =1{1 hour before} other{{count} hours before}}",
+  "@reminderHoursValue": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "reminderDayValue": "1 day before",
+  "settingWeekStart": "First day of week",
+  "editProfile": "Edit profile",
+  "fieldName": "Full name",
+  "fieldMajor": "Major",
+  "fieldFaculty": "Faculty",
+  "fieldStudentNumber": "Student ID",
+  "fieldEntryYear": "Entry year",
+  "biometricUnavailable": "Fingerprint is not available or not enrolled on this device",
+  "biometricNeedsPin": "Enable the PIN lock first",
+  "notificationsDenied": "Notification permission was denied",
+  "notificationsTitle": "Reminders & Notifications",
+  "notificationsSubtitle": "Local device notifications",
+  "classInMinutes": "Class in {count} minutes",
+  "@classInMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "classNow": "Class in progress",
+  "classLaterToday": "Class today at {time}",
+  "@classLaterToday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineTodayAt": "Due today at {time}",
+  "@deadlineTodayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineTomorrowAt": "Due tomorrow at {time}",
+  "@deadlineTomorrowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineInDays": "Due in {count} days",
+  "@deadlineInDays": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "deadlinePassed": "Deadline has passed",
+  "examCountdown": "{type} reminder",
+  "@examCountdown": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "eventUpcoming": "Upcoming event",
+  "backupDone": "Backup completed",
+  "backupDoneBody": "The backup file was saved on this device",
+  "inMinutes": "in {count} min",
+  "@inMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "inHours": "in {count} h",
+  "@inHours": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "inDays": "{count, plural, =1{1 day left} other{{count} days left}}",
+  "@inDays": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "nowLabel": "Now",
+  "yesterday": "Yesterday",
+  "daysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noNotificationsTitle": "You're all caught up",
+  "noNotificationsBody": "Class, deadline and exam reminders will appear here.",
+  "notificationChannel": "CampusLife reminders",
+  "notificationChannelDescription": "Reminders for classes, deadlines, exams and events",
+  "notifyClassTitle": "{course} class",
+  "@notifyClassTitle": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyClassBody": "At {time} • {room}",
+  "@notifyClassBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyDeadlineTitle": "Deadline: {title}",
+  "@notifyDeadlineTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyDeadlineBody": "{course} • by {date}",
+  "@notifyDeadlineBody": {
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyExamTitle": "Upcoming exam: {title}",
+  "@notifyExamTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyEventTitle": "Event: {title}",
+  "@notifyEventTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyAtPlace": "{date} • {place}",
+  "@notifyAtPlace": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "semestersTitle": "Semester Management",
+  "semestersSubtitle": "Archive & start a new term",
+  "activeTag": "Current",
+  "semesterStats": "{courses} courses • {credits} credits",
+  "@semesterStats": {
+    "placeholders": {
+      "courses": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "credits": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "endSemester": "End & archive semester",
+  "pastSemesters": "Archived semesters:",
+  "pastStats": "GPA {gpa} • {credits} credits • {courses} courses",
+  "@pastStats": {
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      },
+      "credits": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "courses": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noGpa": "n/a",
+  "newSemester": "Create a new semester",
+  "noPastSemesters": "No archived semesters yet",
+  "deleteSemesterTitle": "Delete archived semester?",
+  "deleteSemesterBody": "This semester and all of its courses and activities will be permanently deleted.",
+  "endSemesterTitle": "End and archive this semester?",
+  "endSemesterBody": "Courses and activities of this term will be archived on the device and the new term starts empty. Unfinished work stays in the archive.",
+  "archiveAndStart": "Archive & start new",
+  "semesterFormTitle": "New semester",
+  "semesterEditTitle": "Edit semester",
+  "fieldSemesterTitle": "Semester title",
+  "fieldSemesterTitleHint": "e.g. Spring 2027",
+  "fieldStartDate": "Start date",
+  "fieldEndDate": "End date",
+  "fieldTermGpa": "Term GPA",
+  "invalidGpa": "GPA must be a number between 0 and 20",
+  "endAfterStart": "The end date must be after the start date",
+  "archivedTag": "Archived",
+  "semesterArchived": "Semester archived, new term started",
+  "semesterCreated": "Semester created",
+  "archivedReadOnly": "This semester is kept for reference.",
+  "replaceActiveWarning": "The current semester will be archived first.",
+  "dataTitle": "Data Management",
+  "dataSubtitle": "Fully offline SQLite storage",
+  "privacyTitle": "100% private, no server",
+  "privacyBody": "Everything is stored in an SQLite database on your phone. Nothing is sent to a server.",
+  "storageTitle": "Local storage:",
+  "storageStats": "Database: {size} • {courses} courses • {assignments} assignments",
+  "@storageStats": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "courses": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "assignments": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "sizeKilobytes": "{size} KB",
+  "@sizeKilobytes": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeMegabytes": "{size} MB",
+  "@sizeMegabytes": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "lastBackup": "Last backup: {date}",
+  "@lastBackup": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "exportTitle": "Backup (Export JSON):",
+  "exportAction": "Download JSON backup",
+  "importTitle": "Restore backup:",
+  "importAction": "Choose a JSON backup",
+  "importConfirmTitle": "Restore from backup?",
+  "importConfirmBody": "All current data will be replaced with the backup content.",
+  "importAction2": "Restore",
+  "importSuccess": "{count} records restored",
+  "@importSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "importInvalid": "This file is not a valid CampusLife backup",
+  "exportSuccess": "Backup saved",
+  "resetTitle": "Reset data:",
+  "loadSample": "Load sample data",
+  "loadSampleBody": "Current data will be replaced with sample data.",
+  "clearData": "Erase all data",
+  "clearDataBody": "All semesters, courses, assignments and events will be permanently deleted.",
+  "dataCleared": "All data erased",
+  "sampleLoaded": "Sample data loaded",
+  "confirmAction": "Confirm",
+  "searchTitle": "Global Search",
+  "searchSubtitle": "Courses, assignments, projects and exams",
+  "searchHint": "Search courses, tasks or events...",
+  "searchFilterCount": "{label} ({count})",
+  "@searchFilterCount": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "searchStartTitle": "Search everything",
+  "searchStartBody": "Type a course, assignment, project, exam or event name.",
+  "clearSearch": "Clear",
+  "assignmentsTitle": "All Assignments",
+  "assignmentsSubtitle": "{count} active",
+  "@assignmentsSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "filterActive": "Active",
+  "filterOverdue": "Overdue",
+  "filterDone": "Completed",
+  "profilePhoto": "Profile photo",
+  "choosePhoto": "Choose photo",
+  "removePhoto": "Remove photo",
+  "imageSourceTitle": "Choose image from",
+  "fromGallery": "Gallery",
+  "fromCamera": "Camera",
+  "eventPoster": "Event poster (optional)",
+  "addPoster": "Add poster",
+  "changePoster": "Change poster",
+  "removePoster": "Remove poster",
+  "imagePickFailed": "Could not access the image",
+  "pickDate": "Pick a date",
+  "pickTime": "Pick a time"
+}
